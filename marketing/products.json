@@ -39,8 +39,8 @@
   "name": "Unisex Pullover Hoodie",
   "price": 730,
   "categories": [
-   "men-hoodies",
    "hoodies",
+   "men-hoodies",
    "men"
   ],
   "photos": 8,
@@ -51,8 +51,8 @@
   "name": "Female Cropped Hoodie",
   "price": 600,
   "categories": [
-   "women-hoodies",
    "hoodies",
+   "women-hoodies",
    "women"
   ],
   "photos": 8,
