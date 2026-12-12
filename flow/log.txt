@@ -1,0 +1,51 @@
+[mob] doc 200 https://panuwear.com/product/unisex-pullover-hoodie/ cache=DYNAMIC wpsc= loc= st=plugins-loaded;dur=2322, setup-theme;dur=1, after-setup-theme;dur=209, init;dur=446, wp-loaded;dur=6, wp;dur=23, template-redirect;dur=6, wp-head;dur=714, wp-footer;dur=775, render;dur=4, total;dur=4507, queries;dur=381
+cfCacheStatus;desc="DYNAMIC"
+cfEdge;dur=19,cfOrigin;dur=5806
+[mob] NAV https://panuwear.com/product/unisex-pullover-hoodie/
+[mob] picked attribute_color=White, attribute_size=S
+[mob] after add: https://panuwear.com/product/unisex-pullover-hoodie/
+[mob] doc 200 https://panuwear.com/cart/ cache=DYNAMIC wpsc= loc= st=plugins-loaded;dur=233, setup-theme;dur=1, after-setup-theme;dur=24, init;dur=147, wp-loaded;dur=18, wp;dur=8, template-redirect;dur=2, wp-head;dur=560, wp-footer;dur=475, render;dur=5, total;dur=1475, queries;dur=152
+cfCacheStatus;desc="DYNAMIC"
+cfEdge;dur=4,cfOrigin;dur=1600
+cfExtPri
+[mob] NAV https://panuwear.com/cart/
+[mob] cart: {"text":"Cart\n\nPay online at checkout and get ₹20 off.\n\nघर बैठे मँगाओ, सामान मिले तब पैसे दो।\n\nफ्री डिलीवरी\nपूरे भारत में · Free shipping\nकैश ऑन डिलीवरी\nसामान मिले, तब पैसे दो · COD\nProducts in cart\nUnisex Pullover Hoodie\n₹730\nColour: White / Size: S\n−\n+\n₹730\nAdd coupons\nFree Shipping\nFREE\nEstimated total\n₹730\nProceed to Checkout","items":1,"spinner":false}
+[mob] doc 200 https://panuwear.com/checkout/ cache=DYNAMIC wpsc= loc= st=plugins-loaded;dur=221, setup-theme;dur=1, after-setup-theme;dur=19, init;dur=172, wp-loaded;dur=15, wp;dur=8, template-redirect;dur=6, wp-head;dur=569, wp-footer;dur=309, render;dur=3, total;dur=1323, queries;dur=119
+cfCacheStatus;desc="DYNAMIC"
+cfEdge;dur=4,cfOrigin;dur=1653
+cfExtPri
+[mob] NAV https://panuwear.com/checkout/
+warning [mob] console: Unrecognized feature: 'web-share'.
+warning [mob] console: Unrecognized feature: 'local-network-access'.
+warning [mob] console: Unrecognized feature: 'loopback-network'.
+[mob] checkout timing: html+dom 2514 ms, form visible 2555 ms, ttfb 1671 ms
+[mob] api POST 207 /wp-json/wc/store/v1/batch?_locale=site
+[mob] doc 200 https://api.razorpay.com/v1/checkout/public?traffic_env=production&build=b3d0e4327d391011bfd3b9aef01888db20c03d17&checkout_v2=1&new_session=1&run_id=48514673391&rzp_device_id=2.e20cbd6952a4e2d6fff79126245edc525bdf60f9.1797089961481.55989729&unified_session_id=UBBhllXOkowIpu cache= wpsc= loc= st=
+[mob] state: {"cartLoaded":true,"items":1,"coStatus":"idle","pmInit":true,"expInit":true,"avail":["razorpay","cod"],"reg":["razorpay","cod"],"regExp":[],"inner":"<div class=\"with-scroll-to-top__scroll-point\" aria-hidden=\"true\"></div><div class=\"wc-block-components-notices\"></div><div class=\"wc-block-components-notices__snackbar wc-block-components-notice-snackbar-list\" tabindex=\"-1\"><div></div></div><div class=\"wc-block-components-sidebar-layout wc-block-che"}
+[mob] checkout: {"url":"/checkout/","skeleton":0,"form":true,"scripts":["checkout.js","wc-cart-checkout-vendors-frontend.js","wc-cart-checkout-base-frontend.js","blocks-checkout-events.js","keycodes.min.js","blocks-checkout.js","checkout_block.js","wc-payment-method-cod.js","checkout-frontend.js"],"globals":"wc,wcSettings,wp","wcKeys":"wcTypes,blocksCheckoutEvents,wcSettings,wcBlocksRegistry,wcBlocksMiddleware,wcBlocksData,sanitize,blocksComponents,blocksCheckout,wcBlocksSharedContext,wcBlocksSharedHocs,priceFormat,checkout","text":"Checkout\n\nPay online at checkout and get ₹20 off.\n\nघर बैठे मँगाओ, सामान मिले तब पैसे दो।\n\nफ्री डिलीवरी\nपूरे भारत में · Free shipping\nकैश ऑन डिलीवरी\nसामान मिले, तब पैसे दो · COD\nContact information\nContact information\nLog in\nEmail address\n\nYou are currently checking out as a guest.\n\nCreate an account with Panuwear\nShipping address\nShipping address\nCountry/Region\nSelect a country/region\nAfghanistan\nÅland Islands\nAlbania\nAlgeria\nAmerican Samoa\nAndorra\nAngola\nAnguilla\nAntarctica\nAntigua and Barbuda\nArgentina\nArmenia\nAruba\nAustralia\nAustria\nAzerbaijan\nBahamas\nBahrain\nBangladesh\nBarbados\nBelarus\nBelau\nBelgium\nBelize\nBenin\nBermuda\nBhutan\nBolivia\nBonaire, Saint Eustatius and Saba\nBosnia and Herzegov","pay":["razorpay","cod"]}
+[mob] cookies: woocommerce_items_in_cart, wp_woocommerce_session_1efbd9342674e7999a2857f4306bf093, woocommerce_cart_hash
+[desk] doc 200 https://panuwear.com/product/unisex-pullover-hoodie/ cache=DYNAMIC wpsc= loc= st=cfCacheStatus;desc="DYNAMIC"
+cfEdge;dur=15,cfOrigin;dur=294
+[desk] NAV https://panuwear.com/product/unisex-pullover-hoodie/
+[desk] picked attribute_color=White, attribute_size=S
+[desk] after add: https://panuwear.com/product/unisex-pullover-hoodie/
+[desk] doc 200 https://panuwear.com/cart/ cache=DYNAMIC wpsc= loc= st=plugins-loaded;dur=209, setup-theme;dur=1, after-setup-theme;dur=19, init;dur=121, wp-loaded;dur=10, wp;dur=6, template-redirect;dur=2, wp-head;dur=490, wp-footer;dur=313, render;dur=5, total;dur=1176, queries;dur=152
+cfCacheStatus;desc="DYNAMIC"
+cfEdge;dur=3,cfOrigin;dur=1397
+cfExtPri
+[desk] NAV https://panuwear.com/cart/
+[desk] cart: {"text":"Cart\n\nPay online at checkout and get ₹20 off.\n\nघर बैठे मँगाओ, सामान मिले तब पैसे दो।\n\nफ्री डिलीवरी\nपूरे भारत में · Free shipping\nकैश ऑन डिलीवरी\nसामान मिले, तब पैसे दो · COD\nProducts in cart\nPRODUCT\t\nDETAILS\n\tTOTAL\n\n\t\nUnisex Pullover Hoodie\n₹730\nColour: White / Size: S\n−\n+\n\t\n₹730\nCART TOTALS\nAdd coupons\nFree Shipping\nFREE\nEstimated total\n₹730\nProceed to Checkout","items":1,"spinner":false}
+[desk] doc 200 https://panuwear.com/checkout/ cache=DYNAMIC wpsc= loc= st=plugins-loaded;dur=237, setup-theme;dur=1, after-setup-theme;dur=24, init;dur=157, wp-loaded;dur=20, wp;dur=6, template-redirect;dur=6, wp-head;dur=589, wp-footer;dur=316, render;dur=4, total;dur=1360, queries;dur=119
+cfCacheStatus;desc="DYNAMIC"
+cfEdge;dur=3,cfOrigin;dur=1711
+cfExtPri
+[desk] NAV https://panuwear.com/checkout/
+warning [desk] console: Unrecognized feature: 'web-share'.
+warning [desk] console: Unrecognized feature: 'local-network-access'.
+warning [desk] console: Unrecognized feature: 'loopback-network'.
+[desk] checkout timing: html+dom 2368 ms, form visible 2447 ms, ttfb 1727 ms
+[desk] doc 200 https://api.razorpay.com/v1/checkout/public?traffic_env=production&build=b3d0e4327d391011bfd3b9aef01888db20c03d17&checkout_v2=1&new_session=1&run_id=48514673391&rzp_device_id=2.37e1065d620f3dfe208a4d866589429e09b3e3eb.1797089995968.77882125&unified_session_id=UBBiNPXiUYEuNF cache= wpsc= loc= st=
+[desk] api POST 207 /wp-json/wc/store/v1/batch?_locale=site
+[desk] state: {"cartLoaded":true,"items":1,"coStatus":"idle","pmInit":true,"expInit":true,"avail":["razorpay","cod"],"reg":["razorpay","cod"],"regExp":[],"inner":"<div class=\"with-scroll-to-top__scroll-point\" aria-hidden=\"true\"></div><div class=\"wc-block-components-notices\"></div><div class=\"wc-block-components-notices__snackbar wc-block-components-notice-snackbar-list\" tabindex=\"-1\"><div></div></div><div class=\"wc-block-components-sidebar-layout wc-block-che"}
+[desk] checkout: {"url":"/checkout/","skeleton":0,"form":true,"scripts":["checkout.js","wc-cart-checkout-vendors-frontend.js","wc-cart-checkout-base-frontend.js","blocks-checkout-events.js","keycodes.min.js","blocks-checkout.js","checkout_block.js","wc-payment-method-cod.js","checkout-frontend.js"],"globals":"wc,wcSettings,wp","wcKeys":"wcTypes,blocksCheckoutEvents,wcSettings,wcBlocksRegistry,wcBlocksMiddleware,wcBlocksData,sanitize,blocksComponents,blocksCheckout,wcBlocksSharedContext,wcBlocksSharedHocs,priceFormat,checkout","text":"Checkout\n\nPay online at checkout and get ₹20 off.\n\nघर बैठे मँगाओ, सामान मिले तब पैसे दो।\n\nफ्री डिलीवरी\nपूरे भारत में · Free shipping\nकैश ऑन डिलीवरी\nसामान मिले, तब पैसे दो · COD\nContact information\nContact information\nLog in\nEmail address\n\nYou are currently checking out as a guest.\n\nCreate an account with Panuwear\nShipping address\nShipping address\nCountry/Region\nSelect a country/region\nAfghanistan\nÅland Islands\nAlbania\nAlgeria\nAmerican Samoa\nAndorra\nAngola\nAnguilla\nAntarctica\nAntigua and Barbuda\nArgentina\nArmenia\nAruba\nAustralia\nAustria\nAzerbaijan\nBahamas\nBahrain\nBangladesh\nBarbados\nBelarus\nBelau\nBelgium\nBelize\nBenin\nBermuda\nBhutan\nBolivia\nBonaire, Saint Eustatius and Saba\nBosnia and Herzegov","pay":["razorpay","cod"]}
+[desk] cookies: woocommerce_items_in_cart, wp_woocommerce_session_1efbd9342674e7999a2857f4306bf093, woocommerce_cart_hash
