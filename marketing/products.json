@@ -16,8 +16,8 @@
   "price": 400,
   "categories": [
    "men",
-   "men-t-shirts",
-   "t-shirts"
+   "t-shirts",
+   "men-t-shirts"
   ],
   "photos": 2,
   "custom": false
@@ -51,8 +51,8 @@
   "name": "Female Cropped Hoodie",
   "price": 600,
   "categories": [
-   "women-hoodies",
    "hoodies",
+   "women-hoodies",
    "women"
   ],
   "photos": 8,
@@ -63,8 +63,8 @@
   "name": "Unisex Acid Washed Hoodie",
   "price": 1200,
   "categories": [
-   "hoodies",
    "men-hoodies",
+   "hoodies",
    "men"
   ],
   "photos": 8,
