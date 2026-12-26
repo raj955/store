@@ -28,8 +28,8 @@
   "price": 260,
   "categories": [
    "men",
-   "t-shirts",
-   "men-t-shirts"
+   "men-t-shirts",
+   "t-shirts"
   ],
   "photos": 14,
   "custom": false
@@ -39,8 +39,8 @@
   "name": "Unisex Pullover Hoodie",
   "price": 730,
   "categories": [
-   "hoodies",
    "men-hoodies",
+   "hoodies",
    "men"
   ],
   "photos": 8,
@@ -63,8 +63,8 @@
   "name": "Unisex Acid Washed Hoodie",
   "price": 1200,
   "categories": [
-   "men-hoodies",
    "hoodies",
+   "men-hoodies",
    "men"
   ],
   "photos": 8,
